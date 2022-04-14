@@ -1,3 +1,5 @@
+_Read this in other languages: [english](https://github.com/pavelmakis/telexpense/wiki/Connecting-Google-Sheet-to-bot)_
+
 Вы можете подключить к боту как новую таблицу, если используете его впервые, так и изменить ссылку на уже подключенную таблицу, если вы пользовались ботом ранее. Обратите внимание, что не каждая таблица может быть использована для работы с ботом. Для этой задачи был создан [специальный шаблон](https://docs.google.com/spreadsheets/d/1lO9oTJu3CudibuQCCqk-s1t3DSuRNRoty4SLY5UvG_w).
 
 Чтобы подключить к боту свою таблицу, для начала скопируйте [этот шаблон](https://docs.google.com/spreadsheets/d/1lO9oTJu3CudibuQCCqk-s1t3DSuRNRoty4SLY5UvG_w) в свой Google аккаунт. Чтобы это сделать, откройте шаблон, перейдите в `Файл` &rarr; `Создать копию`. Далее укажите имя новой таблицы и ее расположение на вашем Google Диске.
