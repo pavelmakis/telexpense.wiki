@@ -1,3 +1,5 @@
+_Read this in other languages: [русский](https://github.com/pavelmakis/telexpense/wiki/%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-Google-%D0%A2%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8B-%D0%BA-%D0%B1%D0%BE%D1%82%D1%83)_
+
 You can connect a new table if you are using the bot for the first time. You can also change the link to an already connected table if you have already used the bot. Note that any Google Table cannot be used to work with the bot. A specific template was created for this purpose, which can be found [here](https://docs.google.com/spreadsheets/d/1lO9oTJu3CudibuQCCqk-s1t3DSuRNRoty4SLY5UvG_w).
 
 To connect your sheet to the bot, first copy [this template](https://docs.google.com/spreadsheets/d/1lO9oTJu3CudibuQCCqk-s1t3DSuRNRoty4SLY5UvG_w) into your Google account. To do this, open the template, go to `File` &rarr; `Make copy`. Next, specify a name for the sheet that you are comfortable with and specify a location on Google Drive where your sheet will be saved.
