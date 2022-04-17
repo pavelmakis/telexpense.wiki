@@ -1,4 +1,4 @@
-*Read this in other languages: русский*
+*Read this in other languages: [русский](https://github.com/pavelmakis/telexpense/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8B)*
 
 After connecting the sheet to the bot, you need to configure it. The setup is similar to that in any other financial accounting application. Setting up is done once after copying the template.
 
