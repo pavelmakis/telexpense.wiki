@@ -22,13 +22,13 @@ In case you cannot find your currency code, you can enter it manually. Enter the
 
 ### Date format
 
-Each time a new record is added, the date of its addition is copied from the "Today date" block. Therefore, if you want to change the format of the date that will be displayed on the Transactions sheet, select the appropriate format in cell E25 via `Format` &rarr; `Number` &rarr; `Custom date and time`.
+Each time a new record is added, the date of its addition is copied from the "Today date" block. Therefore, if you want to change the format of the date that will be displayed on the "Transactions" sheet, select the appropriate format in cell E25 via `Format` &rarr; `Number` &rarr; `Custom date and time`.
 
 ### Account month day & start of the week
 
 In cell E30, in the "Account month day" block, you can select the day of the month that will be considered the beginning of the month. This can be useful if, for example, you do not get paid on the first day of the month.
 
-Right after that you can choose a day to start the week. In some countries, Sunday or even Tuesday is considered the beginning of the week.
+Right after that you can choose the first day of the week. In some countries, Sunday or even Tuesday is considered the beginning of the week.
 
 ## Setting up accounts
 
