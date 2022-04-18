@@ -22,7 +22,7 @@ The final step, send in the bot chat a link to the table from your account. To d
 After that, you have to wait a little while the bot is checking if he can work with this sheet. If you have done everything correctly, you will get the message `"Great! You are in!"` and you will see buttons like this:
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/57861371/163470111-a3f970c6-0166-447b-a89b-e7f64dca578d.png" alt="bot_buttons" width=650>
+<img src="https://user-images.githubusercontent.com/57861371/163806065-a0a8148a-e68f-41eb-b2ad-8e2a0b914cee.png" alt="bot_buttons" width=650>
 </p>
 
 If you want to connect the bot to another sheet, enter the `/register` command and send a link to the new sheet.
