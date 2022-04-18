@@ -22,7 +22,7 @@ telexpense-bot@telexpense-bot.iam.gserviceaccount.com
 После этого нужно немного подождать пока бот проверяет правильность таблицы. Если вы все сделали правильно, вы получите сообщение `Great! You are in!` и увидите такие кнопки:
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/57861371/163470111-a3f970c6-0166-447b-a89b-e7f64dca578d.png" alt="bot_buttons" width=650>
+<img src="https://user-images.githubusercontent.com/57861371/163806065-a0a8148a-e68f-41eb-b2ad-8e2a0b914cee.png" alt="bot_buttons" width=650>
 </p>
 
 Если вы хотите подключить бота к другой таблице, введите команду `/register` и отправьте ссылку на новую таблицу.
