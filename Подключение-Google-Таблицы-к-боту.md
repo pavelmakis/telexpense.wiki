@@ -8,7 +8,7 @@ _Read this in other languages: [english](https://github.com/pavelmakis/telexpens
 <img src="https://user-images.githubusercontent.com/57861371/163463080-db564637-7f1f-4395-bc86-2f31ceeb7bc6.gif" alt="make_copy" width=650>
 </p>
 
-В открывшееся таблице нажмите кнопку `Поделиться`. Вставьте адрес электронной почты сервисного аккаунта бота в поле и проверьте наличие роли редактора. Почта бота (скопируйте):
+В открывшееся таблице нажмите кнопку `Настройки Доступа`. Вставьте адрес электронной почты сервисного аккаунта бота в поле и проверьте наличие роли редактора. Почта бота (скопируйте):
 ```
 telexpense-bot@telexpense-bot.iam.gserviceaccount.com
 ```
